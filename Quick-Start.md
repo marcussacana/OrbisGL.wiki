@@ -1,6 +1,7 @@
+### Introduction
 The OrbisGL itself is just a library, therefore it requires an native entrypoint for the homebrew creation, this job is done by the "[PS4-OpenOrbis-Mono](https://github.com/marcussacana/PS4-OpenOrbis-Mono)" project, this project needs to be built using the OpenOrbis SDK, and considering that setup a C++ SDK isn't easy for anyone who never used the language, the OrbisGL includes an "Homebrew Template" that include all binaries prebuilt for your usage in debug or release builds.
 
-
+### How to
 For start it you will need a few things downloaded and installed in your machine, currently the template is ready for windows builds only.
 1. **Install the Visual Studio 2022 SDK with .NET Core and .NET Framework 4 installed,**  
 If you had trouble to install the .NET Framework and/or the visual studio keep asking to install it, [click here](https://stackoverflow.com/a/75651725/4860216)
@@ -19,4 +20,4 @@ You will need open the "Developer Command Prompt for VS 2022" in the root direct
 - `Build-Windows remote_debug`, Compiles a project build for remote debugging through itemzflow. An NFSv3 server will be initiated, and you need to configure itemzflow to connect. Upon launching the application, it will also wait for a debugger connection on the same port 2222.
 - `Build-Windows clear`, Clears compilation residues from the folder.
 
-### PS: The commands are case-sensetive so take care!
+**PS: The commands are case-sensetive so take care!**
