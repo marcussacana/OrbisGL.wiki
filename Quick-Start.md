@@ -17,7 +17,7 @@ You can open the initial project `main\main.sln` in JetBrains or MonoDevelop.
 You will need open the "Developer Command Prompt for VS 2022" in the root directory of the homebrew template and run one of the following commands:  
 - `Build-Windows debug`, Compiles a pkg build for debugging. When launching the application, it will freeze until the debugger is connected to port 2222.
 - `Build-Windows release`, Compiles a pkg build for publication.
-- `Build-Windows remote_debug`, Compiles a project build for remote debugging through itemzflow. An NFSv3 server will be initiated, and you need to configure itemzflow to connect. Upon launching the application, it will also wait for a debugger connection on the same port 2222.
+- `Build-Windows remote_debug`, Compiles a project build for remote debugging through [Itemzflow](https://github.com/LightningMods/Itemzflow). An NFSv3 server will be initiated, and you need to configure itemzflow to connect. Upon launching the application, it will also wait for a debugger connection on the same port 2222.
 - `Build-Windows clear`, Clears compilation residues from the folder.
 
 **PS: The commands are case-sensetive so take care!**
